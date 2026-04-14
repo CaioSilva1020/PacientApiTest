@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PatientApi</name>
+    </assembly>
+    <members>
+        <member name="T:PatientApi.Controllers.PatientsController">
+            <summary>
+            Gerenciamento de Pacientes e Telefones
+            </summary>
+        </member>
+        <member name="M:PatientApi.Controllers.PatientsController.Search(System.String,System.String)">
+            <summary>
+            Busca pacientes a partir do nome e sexo.
+            </summary>
+            <param name="name">Parte do nome do paciente.</param>
+            <param name="gender">Sexo do paciente (ex: Masculino, Feminino).</param>
+            <returns>Lista de pacientes encontrados.</returns>
+            <response code="200">Retorna a lista de pacientes (pode ser vazia).</response>
+        </member>
+        <member name="M:PatientApi.Controllers.PatientsController.GetPhones(System.Int32)">
+            <summary>
+            Busca os telefones de um paciente específico pelo ID.
+            </summary>
+            <param name="id">ID único do paciente.</param>
+            <returns>Lista de números de telefone.</returns>
+            <response code="200">Retorna os telefones do paciente.</response>
+            <response code="404">Se o paciente não for encontrado ou não tiver telefones.</response>
+        </member>
+    </members>
+</doc>
